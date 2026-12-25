@@ -49,6 +49,10 @@
 
 ### Fixed
 
+- **A voice that writes British English says dollar amounts in dollars, in
+  words.** `_WORDING` now spells out the dollar rule without digits, and a
+  migration updates unedited `voice_writes` rows while keeping rows somebody
+  edited (#2467).
 - **Only an organization's owner can make another.** Adding a member, in bulk or
   alone, and changing a role now stop at the caller's own role, as invites did,
   and nobody changes the role of a member above them. A last owner's changes
